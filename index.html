@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Memoir Prep Package — Intake</title>
+    <meta
+      name="description"
+      content="Tell me about the material you're sending and what you'd like out of it."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <p class="eyebrow">Memoir Prep Package</p>
+        <h1>Intake</h1>
+        <p class="lede">
+          Thank you for ordering a Memoir Prep Package. This is for larger story
+          material: notes, recordings, family history, genealogy research,
+          photos, transcripts, early drafts or multiple story threads. I will
+          review the material and organize it into a usable prep packet.
+        </p>
+        <p class="lede small">Please answer what you can. Short answers are fine.</p>
+      </header>
+
+      <form id="intake-form" class="form" novalidate>
+        <ol class="questions">
+          <li class="q">
+            <label for="q1">
+              <span class="num">1.</span>
+              What kind of material are you sending?
+            </label>
+            <textarea id="q1" name="q1" rows="3" placeholder="Notes, recordings, transcripts, photos, genealogy records, early drafts, family stories…"></textarea>
+          </li>
+
+          <li class="q">
+            <label for="q2">
+              <span class="num">2.</span>
+              About how much material do you have?
+            </label>
+            <input id="q2" name="q2" type="text" placeholder="e.g. ~50 pages of notes, 3 hours of audio, a folder of photos" />
+          </li>
+
+          <li class="q">
+            <label for="q3">
+              <span class="num">3.</span>
+              What is the larger goal?
+            </label>
+            <textarea id="q3" name="q3" rows="3"></textarea>
+          </li>
+
+          <li class="q">
+            <label for="q4">
+              <span class="num">4.</span>
+              Is this about your life, a family member, a family line, a career, a relationship, an event or a mix?
+            </label>
+            <textarea id="q4" name="q4" rows="3"></textarea>
+          </li>
+
+          <li class="q">
+            <label for="q5">
+              <span class="num">5.</span>
+              What are the main story threads you already see?
+            </label>
+            <textarea id="q5" name="q5" rows="4"></textarea>
+          </li>
+
+          <li class="q">
+            <label for="q6">
+              <span class="num">6.</span>
+              What feels scattered or hard to sort?
+            </label>
+            <textarea id="q6" name="q6" rows="3"></textarea>
+          </li>
+
+          <li class="q">
+            <label>
+              <span class="num">7.</span>
+              Are there recordings or transcripts?
+            </label>
+            <div class="choices">
+              <label class="choice">
+                <input type="radio" name="q7_has" value="Yes" />
+                <span>Yes</span>
+              </label>
+              <label class="choice">
+                <input type="radio" name="q7_has" value="No" />
+                <span>No</span>
+              </label>
+              <label class="choice">
+                <input type="radio" name="q7_has" value="Some" />
+                <span>Some</span>
+              </label>
+            </div>
+            <textarea id="q7_detail" name="q7_detail" rows="2" placeholder="Optional — what and how much?"></textarea>
+          </li>
+
+          <li class="q">
+            <label>
+              <span class="num">8.</span>
+              Are there genealogy records, photos or documents?
+            </label>
+            <div class="choices">
+              <label class="choice">
+                <input type="radio" name="q8_has" value="Yes" />
+                <span>Yes</span>
+              </label>
+              <label class="choice">
+                <input type="radio" name="q8_has" value="No" />
+                <span>No</span>
+              </label>
+              <label class="choice">
+                <input type="radio" name="q8_has" value="Some" />
+                <span>Some</span>
+              </label>
+            </div>
+            <textarea id="q8_detail" name="q8_detail" rows="2" placeholder="Optional — what kind, and how much?"></textarea>
+          </li>
+
+          <li class="q">
+            <label for="q9">
+              <span class="num">9.</span>
+              Are there people I should treat as central?
+            </label>
+            <textarea id="q9" name="q9" rows="3"></textarea>
+          </li>
+
+          <li class="q">
+            <label for="q10">
+              <span class="num">10.</span>
+              Are there people, topics or events that need caution?
+            </label>
+            <textarea id="q10" name="q10" rows="3"></textarea>
+          </li>
+
+          <li class="q">
+            <label>
+              <span class="num">11.</span>
+              Do you want this organized for writing, recording, family sharing, AI use or handoff to a writer/editor?
+            </label>
+            <div class="choices">
+              <label class="choice">
+                <input type="checkbox" name="q11" value="Writing" />
+                <span>Writing</span>
+              </label>
+              <label class="choice">
+                <input type="checkbox" name="q11" value="Recording" />
+                <span>Recording</span>
+              </label>
+              <label class="choice">
+                <input type="checkbox" name="q11" value="Family sharing" />
+                <span>Family sharing</span>
+              </label>
+              <label class="choice">
+                <input type="checkbox" name="q11" value="AI use" />
+                <span>AI use</span>
+              </label>
+              <label class="choice">
+                <input type="checkbox" name="q11" value="Handoff to writer/editor" />
+                <span>Handoff to writer/editor</span>
+              </label>
+            </div>
+            <input
+              id="q11_other"
+              name="q11_other"
+              type="text"
+              placeholder="Something else? (optional)"
+              class="other"
+            />
+          </li>
+
+          <li class="q">
+            <label for="q12">
+              <span class="num">12.</span>
+              What would make this prep packet feel successful?
+            </label>
+            <textarea id="q12" name="q12" rows="4"></textarea>
+          </li>
+
+          <li class="q">
+            <label for="q13">
+              <span class="num">13.</span>
+              Preferred delivery email.
+            </label>
+            <input
+              id="q13"
+              name="q13"
+              type="email"
+              required
+              placeholder="you@example.com"
+            />
+          </li>
+
+          <li class="q">
+            <label for="name">
+              <span class="num">★</span>
+              Your name (for the file label)
+            </label>
+            <input id="name" name="name" type="text" required />
+          </li>
+        </ol>
+
+        <div class="actions">
+          <button type="submit" class="submit">Send my intake</button>
+          <p id="status" class="status" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+
+      <footer class="foot">
+        <p>You'll hear back within a few days with your Memoir Prep Package.</p>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
